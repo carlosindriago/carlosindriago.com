@@ -9,7 +9,7 @@ export interface Experience {
 
 export const experience: Experience[] = [
   {
-    role: 'Software Architect & Full-Stack Developer',
+    role: 'Senior Backend & Full-Stack Engineer',
     company: 'Freelance / Remoto · Lima, Peru',
     period: '2020 — Presente',
     responsibility: 'Diseño y desarrollo de plataformas SaaS, APIs críticas, sistemas de seguridad y automatizaciones para clientes en Latinoamérica y Europa.',
@@ -21,7 +21,7 @@ export const experience: Experience[] = [
     tags: ['Laravel', 'Node.js', 'PostgreSQL', 'AWS', 'Docker', 'WordPress', 'n8n']
   },
   {
-    role: 'Backend Developer & WordPress Engineer',
+    role: 'Senior Software Engineer | Sector Salud & B2B',
     company: 'Proyectos cliente · Venezuela / Remoto',
     period: '2015 — 2020',
     responsibility: 'Desarrollo de sistemas de gestión, e-commerce y aplicaciones de facturación para PYMEs y proyectos remotos.',
@@ -32,16 +32,4 @@ export const experience: Experience[] = [
     ],
     tags: ['PHP', 'MySQL', 'jQuery', 'WooCommerce', 'Linux']
   },
-  {
-    role: 'Desarrollador Web Full-Stack',
-    company: 'Proyectos independientes',
-    period: '2009 — 2015',
-    responsibility: 'Construcción de sitios dinámicos y primeros sistemas de gestión empresarial para clientes locales.',
-    impact: [
-      'Consolidación de fundamentos full-stack en PHP, JavaScript, HTML/CSS y MySQL.',
-      'Traducción de necesidades operativas de negocio en herramientas web funcionales.',
-      'Base técnica combinada con formación en Tecnología Electrónica de UDO Anzoátegui.',
-    ],
-    tags: ['PHP', 'HTML/CSS', 'JavaScript', 'MySQL']
-  }
 ];
