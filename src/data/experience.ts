@@ -9,27 +9,47 @@ export interface Experience {
 
 export const experience: Experience[] = [
   {
-    role: 'Senior Backend & Full-Stack Engineer',
-    company: 'Freelance / Remoto · Lima, Peru',
-    period: '2020 — Presente',
-    responsibility: 'Diseño y desarrollo de plataformas SaaS, APIs críticas, sistemas de seguridad y automatizaciones para clientes en Latinoamérica y Europa.',
+    role: 'Consultor Técnico, Especialista Backend y Automatización',
+    company: 'Freelance / Remoto',
+    period: '2022 — Presente',
+    responsibility: 'Consultoría técnica especializada en backend, automatización y recuperación de infraestructura crítica para clientes en Latinoamérica y Europa.',
     impact: [
-      'Definición de arquitecturas multi-tenant con foco en aislamiento, mantenibilidad y evolución del producto.',
-      'Construcción de soluciones backend y WordPress orientadas a rendimiento, seguridad y operación estable.',
-      'Acompañamiento técnico en decisiones de stack, despliegue, datos e integración con procesos de negocio.',
+      'Restablecimiento de infraestructura crítica Moodle en tiempo récord ante fallos de partición.',
+      'Desarrollo de bots algorítmicos y sistemas de alertas en tiempo real para máxima eficiencia operativa.',
+      'Escalado de plataformas B2B multi-cliente con aislamiento estricto de datos y optimización de carga.',
     ],
-    tags: ['Laravel', 'Node.js', 'PostgreSQL', 'AWS', 'Docker', 'WordPress', 'n8n']
+    tags: ['Node.js', 'PostgreSQL', 'Docker', 'n8n', 'Moodle', 'AWS', 'Laravel']
   },
   {
-    role: 'Senior Software Engineer | Sector Salud & B2B',
-    company: 'Proyectos cliente · Venezuela / Remoto',
-    period: '2015 — 2020',
-    responsibility: 'Desarrollo de sistemas de gestión, e-commerce y aplicaciones de facturación para PYMEs y proyectos remotos.',
+    role: 'Lead Full-Stack Developer',
+    company: 'Consultoría B2B · Sector Educativo Superior · Perú',
+    period: '2021 — 2022',
+    responsibility: 'Liderazgo técnico en modernización digital institucional para una plataforma educativa en el sector universitario peruano.',
     impact: [
-      'Optimización de consultas SQL y bases de datos en sistemas con limitaciones heredadas.',
-      'Implementación de flujos comerciales y administrativos conectados a operación real del negocio.',
-      'Mejora progresiva de soluciones existentes sin interrumpir continuidad de clientes.',
+      'Modernización digital institucional mediante una nueva plataforma educativa, eliminando ineficiencias críticas.',
+      'Implementación de sistemas de gestión interna con control total y seguridad sobre data confidencial.',
     ],
-    tags: ['PHP', 'MySQL', 'jQuery', 'WooCommerce', 'Linux']
+    tags: ['Laravel', 'Vue.js', 'PostgreSQL', 'Linux', 'Docker']
+  },
+  {
+    role: 'Backend & API Developer',
+    company: 'RentalCar App · Venezuela',
+    period: '2020 — 2021',
+    responsibility: 'Arquitectura del backend y la base de datos relacional para una aplicación automotriz multiplataforma con alta concurrencia.',
+    impact: [
+      'Arquitectura de backend y BD relacional para aplicación automotriz multiplataforma escalable.',
+      'Desarrollo de API REST de baja latencia con soporte para alta concurrencia de usuarios.',
+    ],
+    tags: ['Node.js', 'PostgreSQL', 'REST API', 'Docker', 'Mobile']
+  },
+  {
+    role: 'Software Engineer',
+    company: 'Sector Salud · Venezuela',
+    period: '2015 — 2019',
+    responsibility: 'Ingeniería de software en plataformas multiclínica con cumplimiento de normativas HIPAA, gestionando facturación e historiales médicos.',
+    impact: [
+      'Liderazgo en plataformas multiclínica bajo normas HIPAA, gestionando facturación e historiales médicos.',
+    ],
+    tags: ['PHP', 'MySQL', 'JavaScript', 'Linux', 'HIPAA']
   },
 ];
