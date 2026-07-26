@@ -2,7 +2,7 @@
 
 # 👨‍💻 Carlos Indriago — Portfolio
 
-**Software Architect & Full-Stack Developer**  
+**Senior Backend & Full-Stack Engineer**  
 Lima, Perú · Disponible para proyectos remotos
 
 [![Live](https://img.shields.io/badge/🌐_Live-carlosindriago.com-00d4aa?style=for-the-badge)](https://carlosindriago.com)
@@ -15,9 +15,7 @@ Lima, Perú · Disponible para proyectos remotos
 
 ## 🧑‍💼 Carlos Indriago
 
-Arquitecto de software con **+15 años de experiencia** construyendo plataformas SaaS multi-tenant, APIs de alto rendimiento y sistemas de seguridad robustos. Especializado en **Laravel, Node.js, PostgreSQL y AWS**.
-
-> **Buscado en Google como:** Carlos Indriago · Carlos Indriago developer · Carlos Indriago Laravel · Carlos Indriago arquitecto software Lima
+Senior Backend & Full-Stack Engineer con **+10 años de experiencia** construyendo plataformas SaaS multi-tenant, APIs de alto rendimiento y sistemas de seguridad robustos. Especializado en **Laravel, Node.js, PostgreSQL y AWS**.
 
 ---
 
